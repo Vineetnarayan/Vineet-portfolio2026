@@ -34,6 +34,7 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;margin:10px 0 28px}
 .contact-card span{width:42px;height:42px;border-radius:12px;background:#17283e;display:grid;place-items:center;font-weight:900;color:var(--accent)}
 .contact-card small{display:block;color:var(--muted)}.contact-card strong{display:block;font-size:.98rem;word-break:break-word}
 footer{border-top:1px solid var(--line);padding:25px;text-align:center;color:var(--muted);font-size:.9rem}
+
 @media(max-width:760px){
   .nav-links{position:absolute;top:72px;left:0;right:0;background:#0b1627;display:none;flex-direction:column;padding:20px 4%;border-bottom:1px solid var(--line)}
   .nav-links.open{display:flex}.menu-btn{display:block}
@@ -56,3 +57,8 @@ a:focus-visible, button:focus-visible {
 .project-card a {color:var(--accent);font-weight:800}
 .project-card a:hover {text-decoration:underline}
 @media(max-width:760px){.projects-grid{grid-template-columns:1fr}}
+.projects-intro {color:var(--muted);margin:-12px 0 24px}
+.project-card {transition:transform .2s,border-color .2s}
+.project-card:hover {transform:translateY(-4px);border-color:rgba(89,195,255,.45)}
+.project-card a {display:inline-block;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:#17283e}
+.project-card a:hover {text-decoration:none;background:#203752}
