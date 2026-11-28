@@ -1,24 +1,33 @@
-VINEET PORTFOLIO - UPDATED PROJECTS
+VINEET NARAYAN - JAVA FULL STACK DEVELOPER PORTFOLIO
 
-Files:
-- index.html
-- style.css
-- script.js
+PROJECT FILES
+- index.html  : Portfolio page content
+- style.css   : Layout, colours, responsive design and styling
+- script.js   : Mobile navigation and automatic copyright year
+- profile.jpg : Add your profile photo here (optional)
+- assets/     : Put your resume PDF here (optional)
 
-HOW TO RUN:
-1. Extract this ZIP file.
-2. Open the extracted folder in VS Code.
-3. Make sure index.html, style.css and script.js are in the same folder.
-4. Open index.html in a browser (or use the Live Server extension).
+HOW TO RUN IN VS CODE
+1. Extract the ZIP file.
+2. Open the extracted Vineet_Java_Full_Stack_Portfolio folder in VS Code.
+3. Keep index.html, style.css and script.js together in the main folder.
+4. Right-click index.html and choose "Open with Live Server" (if installed),
+   or open index.html directly in your web browser.
 
-The Projects section now includes links to the four GitHub repositories:
-- CSS Mini Project
-- Personal Data Form
-- JavaScript Mini Project
-- Tailwind Mini Project
+PORTFOLIO CONTENT
+- Career direction: Aspiring Java Full Stack Developer.
+- Current skills shown: HTML, CSS, JavaScript, React.js, Java, C, C++,
+  and Git & GitHub. No other skills have been claimed.
+- Existing five projects and their original links are retained.
+- No new projects, work experience, certifications or qualifications added.
+- Career goal wording makes clear that this is an aspiring/learning role.
 
-Note:
-The buttons open the GitHub repositories. A separate Live Demo button can be added
-after each project has been deployed (for example, with GitHub Pages or Netlify).
-Keep your existing profile image and other assets in the same folder structure
-used by your original portfolio.
+PERSONAL ASSETS
+- Add your profile photo as: profile.jpg (in the main project folder).
+- Add your resume as: assets/Vineet_Narayan_Resume.pdf.
+- If you do not have a resume yet, remove the Download Resume button from
+  index.html or add your resume PDF at the path above.
+
+BEFORE PUBLISHING
+Please verify that your name, email, LinkedIn URL, GitHub URL, project links,
+profile photo and resume are correct and up to date.
