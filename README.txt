@@ -17,7 +17,7 @@ HOW TO RUN IN VS CODE
 PORTFOLIO CONTENT
 - Career direction: Aspiring Java Full Stack Developer.
 - Current skills shown: HTML, CSS, JavaScript, React.js, Java, C, C++,
-  and Git & GitHub. No other skills have been claimed.
+  Git & GitHub, SQL and MySQL. No other skills have been claimed.
 - Existing five projects and their original links are retained.
 - No new projects, work experience, certifications or qualifications added.
 - Career goal wording makes clear that this is an aspiring/learning role.
